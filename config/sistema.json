@@ -1,0 +1,48 @@
+{
+  "chunk_size": 50000,
+  "encoding": "latin1",
+  "separador_csv": ";",
+  "workers": 2,
+  "log_level": "INFO",
+
+
+  "date_fields": [
+      "Nascimento",
+      "DataEmissao",
+      "Admissao",
+      "InicioContratacao"
+  ],
+
+  "numeric_as_text_fields": [
+      "NumeroDocumento",
+      "CEP",
+      "Matricula",
+      "Agencia",
+      "Renda",
+      "Conta",
+      "DigitoAgencia",
+      "DigitoConta",
+      "nrBeneficio"
+  ],
+
+    "uppercase_fields": [
+    "Naturalidade"
+  ],
+
+  "trim_fields": [
+    "Naturalidade",
+    "Logradouro",
+    "Complemento",
+    "Bairro",
+    "Cidade"
+  ],
+
+  "replace_fields": {
+    "Nacionalidade": {
+      "01 - ": "",
+      "02 - ": "",
+      "03 - ": ""
+    }
+  }
+
+}

@@ -1,0 +1,40 @@
+{
+  "Contrato": "Proposta",
+  "CPF": "CPF/CNPJ",
+  "Nascimento": "Data de Nascimento/Data de Fundação",
+  "Sexo": "Sexo",
+  "Nacionalidade": "Nacionalidade",
+  "EstadoCivil": "Estado Civil",
+
+  "NumeroDocumento": "Número de Documento",
+  "TipoDocumento": "Tipo de Documento",
+
+  "NomePai": "Nome do Pai",
+  "NomeMae": "Nome da Mãe",
+
+  "Email": "Email",
+
+  "Logradouro": "Logradouro",
+  "Numero": "Número",
+  "Complemento": "Complemento",
+  "Bairro": "Bairro",
+  "Cidade": "Cidade",
+  "UF": "UF",
+  "CEP": "CEP",
+
+  "Renda": "Renda",
+
+  "TelefoneComercial": "Telefone Comercial",
+
+  "Banco": "Banco",
+  "TipoConta": "Tipo de Conta",
+  "Agencia": "Agência",
+  "Conta": "Conta",
+
+  "TipoContrato": "Descrição do Produto",
+  "Admissao": "Data de Cadastro",
+  "OrgaoSecretaria": "Descrição ORGAO",
+  "Upag": "Descrição ORGAO",
+  "InicioContratacao": "Data de Cadastro"
+
+}

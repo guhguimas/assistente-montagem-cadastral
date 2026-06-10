@@ -1,0 +1,6 @@
+{
+  "format": "csv",
+  "file": "outputs/resultado.csv",
+  "delimiter": ";",
+  "encoding": "utf-8-sig"
+}

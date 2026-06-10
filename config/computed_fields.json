@@ -1,0 +1,50 @@
+{
+  "UFNaturalidade": {
+    "type": "fallback",
+    "primary": [
+      "UF do Documento"
+    ],
+    "fallback": [
+      "UF"
+    ]
+  },
+
+  "Naturalidade": {
+    "type": "fallback",
+    "primary": ["Naturalidade"],
+    "fallback": ["Cidade"]
+  },
+
+  "UFDocumento": {
+    "type": "fallback",
+    "primary": ["UF do Documento"],
+    "fallback": ["UF"]
+  },
+
+  "DataEmissao": {
+    "type": "fallback",
+    "primary": ["Data de Emissão"],
+    "fallback": ["Data de Cadastro"]
+  },
+
+  "TelefoneCelular": {
+    "type": "concat",
+    "fields": [
+      "DDD Celular",
+      "Telefone Celular"
+    ],
+    "separator": ""
+  },
+
+  "TelefoneResidencial": {
+    "type": "concat_fallback",
+    "primary": [
+      "DDD Celular",
+      "Telefone Celular"
+    ],
+    "fallback": [
+      "DDD Residencial",
+      "Telefone Residencial"
+    ]
+  }
+}
